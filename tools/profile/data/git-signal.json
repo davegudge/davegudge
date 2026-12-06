@@ -1,11 +1,11 @@
 {
-  "contributions": 305,
+  "contributions": 301,
   "merged_prs": 61,
-  "observed_at": "2026-12-05T23:17:30Z",
-  "pull_requests": 60,
+  "observed_at": "2026-12-06T04:18:37Z",
+  "pull_requests": 56,
   "schema_version": 1,
-  "streak_days": 5,
+  "streak_days": 0,
   "streak_lower_bound": false,
   "timezone": "UTC",
-  "window_start": "2026-11-06T00:00:00Z"
+  "window_start": "2026-11-07T00:00:00Z"
 }
