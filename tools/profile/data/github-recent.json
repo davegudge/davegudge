@@ -1,10 +1,10 @@
 {
   "current_month": {
     "commits": 0,
-    "contributions": 98,
+    "contributions": 96,
     "month": "2026-12",
     "pull_requests": 0,
-    "restricted_contributions": 98
+    "restricted_contributions": 96
   },
   "metric": "profile_contributions",
   "monthly": {
@@ -21,7 +21,7 @@
       "restricted_contributions": 183
     }
   },
-  "observed_at": "2026-12-09T01:18:51Z",
+  "observed_at": "2026-12-09T13:41:22Z",
   "schema_version": 1,
   "scope": "api_visible",
   "source": "github",
