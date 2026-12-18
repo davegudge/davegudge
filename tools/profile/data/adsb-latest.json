@@ -1,8 +1,8 @@
 {
-  "aircraft_seen_last_60_seconds": 159,
-  "aircraft_with_positions_last_60_seconds": 116,
-  "messages_last_15_minutes": 1198055,
-  "observed_at": "2026-12-18T12:50:01+00:00",
+  "aircraft_seen_last_60_seconds": 148,
+  "aircraft_with_positions_last_60_seconds": 115,
+  "messages_last_15_minutes": 1247594,
+  "observed_at": "2026-12-18T18:05:01+00:00",
   "schema_version": 1,
   "source": "dump1090-fa"
 }
