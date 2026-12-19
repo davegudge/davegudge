@@ -1,8 +1,8 @@
 {
   "active_projects": 9,
-  "generated_at": "2026-12-19T13:16:22+00:00",
+  "generated_at": "2026-12-19T17:41:42+00:00",
   "instance": "current",
-  "monitoring_checks_last_24_hours": 25913,
+  "monitoring_checks_last_24_hours": 25912,
   "schema_version": 2,
   "services_healthy": 36,
   "services_monitored": 40,
