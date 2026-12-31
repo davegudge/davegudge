@@ -1,7 +1,7 @@
 {
   "current_month": {
-    "commits": 96,
-    "merge_commits": 49,
+    "commits": 100,
+    "merge_commits": 51,
     "month": "2026-12"
   },
   "metric": "authored_commits_on_integration_branch",
@@ -15,7 +15,7 @@
       "merge_commits": 45
     }
   },
-  "observed_at": "2026-12-31T00:07:47.982705Z",
+  "observed_at": "2026-12-31T06:27:02.683068Z",
   "schema_version": 2,
   "source": "gitlab",
   "start_date": "2026-10-12",
